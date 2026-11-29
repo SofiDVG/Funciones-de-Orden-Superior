@@ -1,0 +1,403 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    height: 100%;
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-family: 'Bright DEMO', sans-serif;
+    color: #ffffff;
+    p{
+        font-size: 20px;
+    }
+
+}
+.HomePage{
+    background: url(Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.pages{
+    background: url(Ybackground.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    object-position: center;
+    }
+.nav{
+    background-color: black;
+    border-radius: 5%;
+    color: white;
+}
+nav{
+    background-color: black;
+    width: 100%;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.buton {
+    display: inline-block;
+    padding: 10px 24px;
+    margin: 10px 0px 10px 0px;
+    font-size: 16px;
+    color: black;
+    background-color: white;
+    text-decoration: none;
+    border: 3px solid white;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.buton:hover {
+    background-color:rgba(0, 0, 0, 0.885);
+    color: white;
+}
+.Price{
+    color-scheme: green;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: min(1100px, 90%);
+    justify-content: center;
+
+}
+
+
+.cont {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    justify-items: center;
+}
+
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    justify-content: center;
+    border: 2px solid white;
+    border-radius: 12px;
+}
+
+.textarea {
+    height: 120px;
+    width: 100%;
+    padding: 10%;
+    margin-bottom:50%;
+    margin-top: 10px;
+    resize: none;
+}
+
+
+
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color:black;
+    justify-content: space-between;
+    margin-bottom: 0%;
+    width: 100%;
+    box-shadow: 0 50vh 0 50vh #000;
+}
+
+.productos{
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+}
+
+.background{
+    max-width: 100%;
+    position: relative;
+    display: flex;
+    margin-top: 0;
+    margin-left: 0;
+}
+
+
+
+.logo{
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    height: 50px;
+    width: 100px;
+}
+.Beatles{
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: auto;
+    margin-top: 0%;
+    display: flex;
+    margin-left: 41%;
+    height: fit-content;
+    width: auto;
+    object-fit: cover;
+}
+
+.Beatles2{
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: auto;
+    margin-top: 0%;
+    display: flex;
+    margin-left: 67%;
+    height: fit-content;
+    width: auto;
+    object-fit: cover;
+
+
+
+}
+.bar{
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    text-align: right;
+    align-items: right;
+    align-self: right;
+    width: 100%;
+}
+.box{
+    background-color:rgba(0, 0, 0, 0.885);
+    justify-content: space-between;
+    border-radius: 0px 50px 30px 0px ;
+    padding: 10px;
+    margin-top: 5%;
+    margin-right: 30%;
+    margin-bottom: 5%;
+}
+
+.img{
+    width:515px;
+    height:200px;
+    border: solid black;
+    border-radius: 6%;
+    object-fit:cover;
+}
+.img2{
+    width:200px;
+    height:200px;
+    border: solid black;
+    border-radius: 6%;
+    object-fit: contain;
+    
+}
+
+@keyframes spin {
+from { transform: rotate(0deg); }
+to { transform: rotate(360deg); }
+}
+
+.rotate-inf {
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    margin: 60px 0px 00px 850px;
+    display: flex;
+    height: 600px;    
+    width: 600px;
+    animation: spin 4s linear infinite;
+    display: block;
+    height: auto;
+}
+
+
+
+@media (max-width: 800px) {
+    .HomePage{
+        background-image: url(https://i.redd.it/ib0m9m5v8wg61.jpg);
+    }
+    h1,h2,h3,h4, h5, h6, p, label, input {
+        font-size: 25px;
+    }
+
+    .navbar-nav.bar {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content: center;
+    width: 100%;
+
+}
+    }
+    .cont {
+        grid-template-columns: 1fr;
+    }
+
+    .card img,
+    .img {
+        width: 100%;
+    }
+    .textarea{
+        padding: 10%;
+    }
+    .box{
+    background-color:rgba(0, 0, 0, 0.885);
+    justify-content: space-between;
+    border-radius: 30px ;
+    padding: 10px;
+    margin-top: 5%;
+    margin-left: 5%;
+
+    margin-bottom: 10px;
+    }
+    
+@media (max-width: 800px) {
+    .HomePage{
+        background-image: url(https://i.redd.it/ib0m9m5v8wg61.jpg);
+    }
+    h1,h2,h3,h4, h5, h6, p, label, input {
+        font-size: 25px;
+    }
+
+    .navbar-nav.bar {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content: center;
+    width: 100%;
+
+}
+    }
+    .cont {
+        grid-template-columns: 1fr;
+    }
+
+    .card img,
+    .img {
+        width: 100%;
+    }
+
+    .textarea{
+        padding: 10%;
+    }
+    .box{
+    background-color:rgba(0, 0, 0, 0.885);
+    justify-content: space-between;
+    border-radius: 30px ;
+    padding: 10px;
+    margin-top: 5%;
+    margin-left: 5%;
+
+    margin-bottom: 10px;
+    }
+    
+
+
+@media (min-width: 992px) {
+    nav form {
+        flex: 0 1 300px;
+        min-width: 0;
+    }
+    nav .container-fluid > .bar {
+        flex: 1 1 auto;
+        width: auto;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 991.98px) {
+        h4, h5, h6, p, label, input {
+        font-size: 30px;
+    }
+
+    nav .container-fluid {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav form {
+        flex: 1 1 200px;
+        min-width: 0;
+    }
+
+    nav .container-fluid > .bar {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 800px) {
+    .rotating,
+    .rotate-inf, 
+    .Beatles,    
+    .Beatles2 {    
+        display: none;
+    }
+    .pages {
+        background: #e8641e;
+    }
+    body.pages::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background: url(Ybackground.png) center / cover no-repeat;
+    }
+
+@media (min-width: 992px) {
+    nav form {
+        flex: 0 1 300px;
+        min-width: 0;
+    }
+    nav .container-fluid > .bar {
+        flex: 1 1 auto;
+        width: auto;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 991.98px) {
+        h4, h5, h6, p, label, input {
+        font-size: 30px;
+    }
+
+    nav .container-fluid {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav form {
+        flex: 1 1 200px;
+        min-width: 0;
+    }
+
+    nav .container-fluid > .bar {
+        flex-basis: 100%;
+    }
+    @media (max-width: 991.98px) {
+    footer {
+        margin-top: 65%;
+    }
+    }
+}
+}
